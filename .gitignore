@@ -1,0 +1,47 @@
+# ======================================
+# Keil uVision5 工程忽略文件 (根目录通用版)
+# 自动递归忽略所有子目录的对应文件
+# ======================================
+
+# 1. 编译输出文件 (递归匹配所有子目录)
+*.axf          # 调试可执行文件
+*.hex          # 烧录固件文件
+*.bin          # 二进制烧录文件
+*.elf          # ELF 调试文件
+*.lib          # 编译生成的库文件
+*.o            # 目标文件
+*.obj          # Keil 目标文件
+*.a            # 静态库文件
+*.map          # 内存映射文件
+*.lst          # 列表文件
+*.mpl          # 工程列表文件
+
+# 2. Keil 工程临时/配置文件 (递归匹配)
+*.uvoptx       # Keil 调试器配置文件 (新版本)
+*.uvopt        # 旧版本调试器配置
+*.uvguix       # Keil GUI 界面布局配置
+*.uvgui        # 旧版本界面配置
+*.dbgconf      # 调试配置文件
+*.dep          # 依赖文件
+*.uvdproj      # 调试工程文件
+
+# 3. 编译/调试临时文件夹 (递归匹配所有子目录的同名文件夹)
+Objects/       # 所有目录下的 Objects/ 都忽略
+Listings/      # 所有目录下的 Listings/ 都忽略
+Output/        # 所有目录下的 Output/ 都忽略
+Debug/         # 所有目录下的 Debug/ 都忽略
+Release/       # 所有目录下的 Release/ 都忽略
+build/         # 所有目录下的 build/ 都忽略
+RTE/           # 所有目录下的 RTE/ 都忽略
+.vscode/       # 所有目录下的 .vscode/ 都忽略
+DebugConfig/   # 所有目录下的 DebugConfig/ 都忽略
+__pycache__/   # Python 缓存
+
+# 4. 系统/编辑器临时文件
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+*.swp
+.idea/
+*.log
